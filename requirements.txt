@@ -1,0 +1,10 @@
+streamlit>=1.20
+python-dotenv
+requests
+pillow
+opencv-python
+google-generativeai
+openai-whisper @ git+https://github.com/openai/whisper.git
+numpy
+
+# Note: ffmpeg is required for audio transcription (install with: brew install ffmpeg)
